@@ -8,7 +8,6 @@ All LiPo batteries require a special charger that reduces the risk of a battery 
 
 <figure>
     <img src="media/Charger.jpg" alt="LiPo Battery Charger" width = 600.0>
-    <figcaption>Charger with the JST and XT60 connectors used for charging the battery</figcaption>
 </figure>
 
 ### Steps for Charging
