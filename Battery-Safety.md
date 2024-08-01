@@ -26,7 +26,7 @@ Press the '+' and '-' buttons to select the battery type if 'Lithium' is not alr
 
     <img src="media/Safety_Case.jpg" alt="Battery in Charging Case" width = 400.0>
 
-4. Use the '+' and '-' buttons to navigate to the 'LiPo Balance CHG' option. The charger will automatically detect the battery type (11.1V (3S)) once any button is pressed. If a voltage other than 11.1V (3S) is displayed, **DO NOT** proceed to charge the battery. See the troubleshooting section for alternate instructions.
+4. Use the '+' and '-' buttons to navigate to the 'LiPo Balance CHG' option. The charger will automatically detect the battery type (11.1V (3S)) once any button is pressed. If a voltage other than 11.1V (3S) is displayed, **DO NOT** proceed to charge the battery. See the troubleshooting section for alternate instructions. The charging current (displayed on the bottom left) is recommended as 1.3 A. Charging current should never be set to higher than 2.6 A, per manufacturer's specifications.
 
     <img src="media/LiPo_Balance_11.1V.jpg" alt="Charger Screen" width = 400.0>
 
