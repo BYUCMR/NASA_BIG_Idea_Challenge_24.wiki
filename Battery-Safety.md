@@ -6,12 +6,18 @@ The batteries used in this project are 3S 1300mAh 45C 11.1V LiPo batteries. An e
 ## Battery Procedure
 All LiPo batteries require a special charger that reduces the risk of a battery fire during charging. The chargers used for this project are capable of balance charging/discharging, meaning that they can connect to each cell individually. This is important because it ensures that each cell is charged to the same voltage, resulting in safer operation.
 
+There are three designations for the charge on our batteries: Charged (~12.6V), Storage (~11.4V), and Discharged (<11.3V). Each designation has its own storage container with the battery & cell voltages marked on the side.
+
+**NOTE:** A battery voltage of 11.1V - the 'nominal' voltage for these batteries - means the battery is **low** and needs to be charged.
+
 <figure>
     <img src="media/Charger.jpg" alt="LiPo Battery Charger" width = 600.0>
 </figure>
 
 ### Steps for Charging
-0. During the charging period, it is required that someone be present in the room at all times. Even if you sit at the desk with the charger, leave a personal item such as a phone, wallet, or keys next to the charger to ensure you don't forget about the battery and leave.
+0. Before charging a battery, use the battery tester to determine the overall battery voltage and the voltage of each cell. Only charge a battery if it needs it, but only use batteries that are mostly or fully charged. During the charging period, someone must be present in the room at all times. Even if you sit at the desk with the charger, leave a personal item such as a phone, wallet, or keys next to the charger to ensure you don't forget about the battery and leave.
+
+    <img src="media/Battery_Tester.jpg" alt="LiPo Battery Tester" width = 600.0>
 
 1. Plug the charger into a wall outlet, flip the switch on the back of the module, and confirm that the charger powers on. The screen should display the message shown below.
 Press the '+' and '-' buttons to select the battery type if 'Lithium' is not already displayed. Press the 'Enter/Start' button to confirm the selection.
