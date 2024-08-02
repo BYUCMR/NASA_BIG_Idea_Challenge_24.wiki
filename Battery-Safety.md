@@ -71,7 +71,7 @@ If you are unsure whether a battery is safe to use or charge, ask another studen
 This case should be rare, because a bad battery should be identified with the battery tester before connecting the charger. If the charger displays a 7.4V (2S) battery instead of a 11.1V (3S) battery, **DO NOT** proceed to charge the battery. Instead, disconnect the battery from the charger, use the [battery tester](#how-do-i-use-the-battery-tester) to confirm the battery and cell voltages are below the safe threshold, then follow the instructions in the [battery disposal](#battery-disposal) section.
 
 ### Battery Disposal
-**NOTE:** The following steps are only for batteries that have dropped below their safe voltage range. If a battery is puffed, punctured, or damaged in any way, contact [BYU Risk Management](https://risk.byu.edu/) (801-422-4468) for assistance.
+**NOTE:** The following steps are only for batteries that have dropped below their safe voltage range. If a battery is punctured or damaged in any way, contact [BYU Risk Management](https://risk.byu.edu/) (801-422-4468) for assistance.
 
 For batteries that have dropped below their safe voltage range, BYU Risk Management will assist with disposing of them. Start by using a LiPo Killer to completely drain the LiPo to 0V. Tape off the XT60 and JST connectors with electrical tape to prevent the possibility of a short circuit and place the battery in one of the LiPo charging bags. Walk it over to the battery disposal tote just inside the loading door of the Clyde building (near the Rocketry lab) and place the battery (not the bag) in the disposal tote. It's recommended to send a message in Teams updating the group. Return the charging bag to the charging station.
 
