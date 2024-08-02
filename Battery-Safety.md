@@ -3,7 +3,7 @@ The batteries used in this project are 3S 1300mAh 45C 11.1V LiPo batteries. An e
 
 <img src="media/LiPo_battery.jpg" alt="LiPo Battery" width = 300.0>
 
-## Battery Procedure
+# Battery Procedure
 All LiPo batteries require a special charger that reduces the risk of a battery fire during charging. The chargers used for this project are capable of balance charging/discharging, meaning that they can connect to each cell individually. This is important because it ensures that each cell is charged to the same voltage, resulting in safer operation.
 
 There are three designations for the charge on our batteries: Charged (~12.6V), Storage (~11.4V), and Discharged (11.3-10.5V). Each designation has its own storage container with the battery & cell voltages marked on the side.
@@ -16,7 +16,7 @@ There are three designations for the charge on our batteries: Charged (~12.6V), 
     <img src="media/Charger.jpg" alt="LiPo Battery Charger" width = 600.0>
 </figure>
 
-### Steps for Charging
+## Steps for Charging
 0. Before charging a battery, use the [battery tester](#how-do-i-use-the-battery-tester) to determine the overall battery voltage and the voltage of each cell. Only charge a battery if it needs it, but only use batteries that are mostly or fully charged. During the charging period, someone must be present in the room at all times. Even if you sit at the desk with the charger, leave a personal item such as a phone, wallet, or keys next to the charger to ensure you don't forget about the battery and leave.
 
     <img src="media/Battery_Tester.jpg" alt="LiPo Battery Tester" width = 600.0>
@@ -51,7 +51,7 @@ Press the '+' and '-' buttons to select the battery type if 'Lithium' is not alr
     <img src="media/Fully_Charged.jpg" alt="Fully Charged Battery" width = 400.0> <img src="media/Charge_Me.jpg" alt="Drained batteries" width = 400.0>
 
 
-### Steps for Storing Batteries
+## Steps for Storing Batteries
 The ME department classifies a battery as 'in storage' if it will go unused for longer than 24 hours. Some LiPo batteries can be left at full charge for multiple days without adverse affects. When preparing a battery for storage, it should be discharged to 11.4V and placed in the storage container. Begin with steps 1-3 from the [charging instructions](#steps-for-charging) above.
 
 1. Use the '+' and '-' buttons to navigate to the 'LiPo Storage' option. The charger will detect the battery type as before, and the same warnings apply.
@@ -60,17 +60,17 @@ The ME department classifies a battery as 'in storage' if it will go unused for 
 
 3. Once the charger has finished bringing the battery to storage voltage, disconnect the battery from the charger, turn off the charger, and put the battery and charger away.
 
-## Troubleshooting & FAQ
+# Troubleshooting & FAQ
 
-### How do I use the Battery Tester?
+## How do I use the Battery Tester?
 The battery tester is a standalone reverse-voltage protected unit that enables you to quickly check the voltage of a battery and each of its cells. To use the tester, connect the JST plug to the leftmost pins on the tester (as displayed in the [image](#steps-for-charging) from step 0). If it doesn't turn on, just try pins until it works (you won't break it). The unit will beep twice (loudly) and display the total voltage, then automatically cycle through each cell voltage. If every cell is within a safe voltage, and within 0.5V of the other cells, the tester will remain silent and you can proceed to use or charge the battery. If any cell is below 3.5V, the tester will beep continuously. If a cell is below 3.2V or varies more than 0.5V from the other cells, the battery is no longer useable. In this case, **DO NOT** use or charge the battery. See the instructions in the [batttery disposal](#battery-disposal) section to safely get rid of the battery.
 
 If you are unsure whether a battery is safe to use or charge, ask another student or professor for help.
 
-### Charger displays the wrong battery voltage
+## Charger displays the wrong battery voltage
 This case should be rare, because a bad battery should be identified with the battery tester before connecting the charger. If the charger displays a 7.4V (2S) battery instead of a 11.1V (3S) battery, **DO NOT** proceed to charge the battery. Instead, disconnect the battery from the charger, use the [battery tester](#how-do-i-use-the-battery-tester) to confirm the battery and cell voltages are below the safe threshold, then follow the instructions in the [battery disposal](#battery-disposal) section.
 
-### Battery Disposal
+## Battery Disposal
 **NOTE:** The following steps are only for batteries that have dropped below their safe voltage range. If a battery is punctured or damaged in any way, contact [BYU Risk Management](https://risk.byu.edu/) (801-422-4468) for assistance.
 
 For batteries that have dropped below their safe voltage range, BYU Risk Management will assist with disposing of them. Start by using a LiPo Killer to completely drain the LiPo to 0V. Tape off the XT60 and JST connectors with electrical tape to prevent the possibility of a short circuit and place the battery in one of the LiPo charging bags. Walk it over to the battery disposal tote just inside the loading door of the Clyde building (near the Rocketry lab) and place the battery (not the bag) in the disposal tote. It's recommended to send a message in Teams updating the group. Return the charging bag to the charging station.
