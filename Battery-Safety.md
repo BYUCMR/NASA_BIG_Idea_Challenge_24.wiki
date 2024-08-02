@@ -40,7 +40,7 @@ Press the '+' and '-' buttons to select the battery type if 'Lithium' is not alr
 
 5. If the correct voltage is displayed, press and hold the 'Enter/Start' button. The charger will run a battery check and display the expected configuration. If the configuration is correct, press the 'Enter/Start' button again to begin charging.
 
-    <img src="media/Battery_Check.jpg" alt="Battery Check" width = 400.0> <img src="media/Confirm_Battery.jpg" alt="Battery confirmation" width = 400.0>
+    <img src="media/Battery_Check.jpg" alt="Battery Check" width = 300.0> <img src="media/Confirm_Battery.jpg" alt="Battery confirmation" width = 300.0>
 
 6. The charger will display the charging status, including the charging voltage (different from the current battery voltage), current amperage, and the amount of charge that has been added to the battery (see below). The charger will automatically stop charging when the battery reaches the desired voltage (30-50 minutes) and beep to indicate it's finished.
 
@@ -48,7 +48,7 @@ Press the '+' and '-' buttons to select the battery type if 'Lithium' is not alr
 
 7. Once the battery is fully charged, disconnect the battery from the charger. Turn off the charger, unplug it from the outlet, and put it away. The battery should be used immediately (within 24 hours). After a battery is done being used for the day, it should be discharged to storage voltage (11.4V) and placed in the storage container. See the next set of instructions for charging/discharging a battery to storage voltage.
 
-    <img src="media/Fully_Charged.jpg" alt="Fully Charged Battery" width = 400.0> <img src="media/Charge_Me.jpg" alt="Drained batteries" width = 400.0>
+    <img src="media/Fully_Charged.jpg" alt="Fully Charged Battery" width = 250.0> <img src="media/Charge_Me.jpg" alt="Drained batteries" width = 250.0>
 
 
 ## Steps for Storing Batteries
@@ -76,3 +76,5 @@ This case should be rare, because a bad battery should be identified with the ba
 For batteries that have dropped below their safe voltage range, BYU Risk Management will assist with disposing of them. Start by using a LiPo Killer to completely drain the LiPo to 0V. Tape off the XT60 and JST connectors with electrical tape to prevent the possibility of a short circuit and place the battery in one of the LiPo charging bags. Walk it over to the battery disposal tote just inside the loading door of the Clyde building (near the Rocketry lab) and place the battery (not the bag) in the disposal tote. It's recommended to send a message in Teams updating the group. Return the charging bag to the charging station.
 
 <img src="media/Drained_Battery.jpg" alt="Drained & Taped Battery" width = 400.0>
+
+Updated 8/2/2024 by Spencer Stowell
